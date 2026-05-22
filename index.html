@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+    <script type="module" src="js/components/elementos/tabla-usuarios.js"></script>
+
+    <title>Gestión de Usuarios</title>
+
+    <style>
+        body{
+            background-color: #f4f6f9;
+        }
+
+        .dashboard-header{
+            background: white;
+            padding: 20px;
+            border-bottom: 1px solid #ddd;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div class="dashboard-header">
+        <div class="container">
+            <h1 class="h3 mb-0">👤 Gestión de Usuarios</h1>
+            <small class="text-primary">Panel administrativo </small>
+        </div>
+    </div>
+
+    <!-- CONTENIDO -->
+    <div class="container">
+
+        <div class="card shadow-sm">
+            <div class="card-body">
+
+                <tabla-usuarios></tabla-usuarios>
+
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

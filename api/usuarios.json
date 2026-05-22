@@ -1,0 +1,45 @@
+[
+	{
+		"id": "1",
+		"email": "ana.perez@example.com",
+		"nombre": "Ana Pérez",
+		"celular": "5512345678",
+		"ciudad": "Chiclayo"
+	},
+	{
+		"id": "2",
+		"email": "carlos.ramirez@example.com",
+		"nombre": "Carlos Ramírez",
+		"celular": "5523456789",
+		"ciudad": "Ferreñafe"
+	},
+	{
+		"id": "3",
+		"email": "mariana.lopez@example.com",
+		"nombre": "Mariana López",
+		"celular": "5534567890",
+		"ciudad": "Lima"
+	},
+	{
+		"id": "4",
+		"email": "juan.martinez@example.com",
+		"nombre": "Juan Martínez",
+		"celular": "5545678901",
+		"ciudad": "Juliaca"
+	},
+	{
+		"id": "5",
+		"email": "laura.gomez@example.com",
+		"nombre": "Laura Gómez",
+		"celular": "5556789012",
+		"ciudad": "Tumbes"
+	},
+	{
+		"id": "6",
+		"email": "ricardo.sanchez@example.com",
+		"nombre": "Ricardo Sánchez",
+		"celular": "5567890123",
+		"ciudad": "Madrid"
+	}
+	
+]
